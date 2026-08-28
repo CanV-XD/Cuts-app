@@ -1,0 +1,9 @@
+Folder PATH listing for volume Windows
+Volume serial number is 00000227 58EF:C25A
+C:\CUTS-CLEAN\APP
+¦   index.tsx
+¦   
++---(create-post)
++---(registration)
++---(tabs)
++---cuts
